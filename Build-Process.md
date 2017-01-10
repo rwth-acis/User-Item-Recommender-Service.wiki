@@ -1,13 +1,13 @@
 # Building the User-Item Recommender Service
 
 ## Short instructions
-* Import the project into Eclipse
-* Build using build.xml with target get_deps
-* Manually add yFiles library y.jar to the lib directory
-* Build using build.xml with target all
-* Set JDBC parameters in file etc/i5.las2peer.services.recommender.RecommenderMain.properties
-* Run the Web service using bin/start_network.sh or bin/start_network.bat
-* Run the CLI application using bin/recommender_cli.sh
+1. Import the project into Eclipse
+1. Build using build.xml with target get_deps
+1. Manually add yFiles library y.jar to the lib directory
+1. Build using build.xml with target all
+1. Set JDBC parameters in file etc/i5.las2peer.services.recommender.RecommenderMain.properties
+1. Run the Web service using bin/start_network.sh or bin/start_network.bat
+1. Run the CLI application using bin/recommender_cli.sh
 
 
 ## Detailed instructions
