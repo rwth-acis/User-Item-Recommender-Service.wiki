@@ -31,11 +31,11 @@ After all dependencies were added, Eclipse should indicate no more errors for th
 
     In Eclipse open the file etc/i5.las2peer.services.recommender.RecommenderMain.properties and set the parameters according to your database setup. The following parameters need to be set:
 
-    jdbcDriverClassName=com.mysql.jdbc.Driver
-    jdbcUrl=jdbc:mysql://localhost:3306/
-    jdbcSchema=Recommender
-    jdbcLogin=user
-    jdbcPass=password
+    `jdbcDriverClassName=com.mysql.jdbc.Driver`
+    `jdbcUrl=jdbc:mysql://localhost:3306/`
+    `jdbcSchema=Recommender`
+    `jdbcLogin=user`
+    `jdbcPass=password`
 
     The recommender system was developed and tested using a MySQL database (version 5.6.31). Using the above settings, the MySQL service must be reachable on port 3306 on the same machine (localhost), a schema named Recommender must be created and a user with the following privileges on that schema must be added: CREATE, DELETE, INSERT, DROP, SELECT, UPDATE. The schema should be empty, tables can be created using the Web service.
 
