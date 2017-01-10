@@ -14,7 +14,7 @@
 
 1. **Download project from GitHub and import into Eclipse**
 
-    Go to the project main page (https://github.com/rwth-acis/User-Item-Recommender-Service), click the "Clone or download" button on the top right and select "Download ZIP". Save and extract the file to a location of your choice. Open Eclipse, select File->Import and then General-> Exising Projects into Workplace. Select as root directory the directory where you extracted the ZIP.
+    Go to the [project main page] (https://github.com/rwth-acis/User-Item-Recommender-Service), click the "Clone or download" button on the top right and select "Download ZIP". Save and extract the file to a location of your choice. Open Eclipse, select File->Import and then General-> Exising Projects into Workplace. Select as root directory the directory where you extracted the ZIP.
 
 2. **Get dependencies**
 
@@ -43,8 +43,8 @@ After all dependencies were added, Eclipse should indicate no more errors for th
 
     Start a command shell and navigate to the project directory. On Windows run bin/start_network.bat and on Linux run bin/start_network.sh to start the las2peer network and the recommender service. By default the Web service is reachable on port 8080. This can be changed by editing the /etc/i5.las2peer.webConnector.WebConnector.properties file.
 
-    Usage of the Web service is described here (...).
+    Usage of the Web service is described [here] (https://github.com/rwth-acis/User-Item-Recommender-Service/wiki/Using-the-Web-service).
 
 6. **Run the CLI application**
 
-    Start a command shell and navigate to the project directory. Run bin/recommender_cli.sh. If run without parameters then an evaluation on the default dataset file (datasets/ratings.txt) using the default recommender algorithm (ItemKNN) is performed. More details on using the CLI application are given here (...).
+    Start a command shell and navigate to the project directory. Run bin/recommender_cli.sh. If run without parameters then an evaluation on the default dataset file (datasets/ratings.txt) using the default recommender algorithm (ItemKNN) is performed. More details on using the CLI application are given [here] (https://github.com/rwth-acis/User-Item-Recommender-Service/wiki/Using-the-CLI-application).
