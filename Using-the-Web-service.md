@@ -12,5 +12,6 @@ The Web service provides the following functionality:
 
 The Web service can be started using the _start_network.bat_ and _start_network.sh_ scripts which start a las2peer network and deploy the Web service. Open a command shell, navigate to the project folder and run `bin/start_network.bat` or `bin/start_network.sh`. The Web service can then be reached at _http://localhost:8080_.
 
-The provided resources and operations are documented using [Swagger] (http://swagger.io/). The Swagger JSON file is reachable at _http://localhost:8080/swagger.json_ and can be displayed using [Swagger UI] (http://swagger.io/swagger-ui/):
+The provided resources and operations are documented using [Swagger] (http://swagger.io/). The Swagger JSON file is reachable at _http://localhost:8080/swagger.json_ and can be displayed using [SwaggerUI] (http://swagger.io/swagger-ui/):
 
+![SwaggerUI interface](images/swagger.jpg)
