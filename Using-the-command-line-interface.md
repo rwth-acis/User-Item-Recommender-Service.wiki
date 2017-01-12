@@ -2,11 +2,18 @@
 
 The recommender system command line interface was designed for the evaluation of recommender algorithms on a computing cluster. Therefore all settings regarding the evaluation can be provided on the command line and no interaction with the application is needed.
 
-The command line interface is started using the `recommender_cli.sh` shell script. Open a command shell, navigate to the project directory and run `bin/recommender_cli.sh`. If run without parameters then an evaluation on the default dataset file (datasets/ratings.txt) using the default recommender algorithm (ItemKNN) is performed.
+The command line interface is started using the _recommender_cli.sh_ shell script. Open a command shell, navigate to the project directory and run `bin/recommender_cli.sh`. If run without parameters then an evaluation on the default dataset file (datasets/ratings.txt) using the default recommender algorithm (ItemKNN) is performed.
 
-The following example runs an evaluation using a Movielens dataset file located at `datasets/ratings-ml-10k.txt` using a time-dependent evaluation protocol with five evaluation instances/folds on the TCNSVD recommender model with DMID community detection:
+The following example runs an evaluation using a Movielens dataset file located at _datasets/ratings-ml-10k.txt_ using a time-dependent evaluation protocol with five evaluation instances/folds on the TCNSVD recommender model with DMID community detection:
 
-`bin/recommender_cli.sh --dataset-type movielens --ratings-file datasets/ratings-ml-10k.txt --eval-type timecv --eval-folds 5 --rec-algo TCNSVD --cd-algo DMID`
+```
+bin/recommender_cli.sh --dataset-type movielens
+                       --ratings-file datasets/ratings-ml-10k.txt
+                       --eval-type timecv
+                       --eval-folds 5
+                       --rec-algo TCNSVD
+                       --cd-algo DMID
+```
 
 # List of options
 
