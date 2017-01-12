@@ -16,6 +16,9 @@ The Web service provides the following functionality:
 #Starting the Web service
 The Web service can be started using the _start_network.bat_ and _start_network.sh_ scripts which start a las2peer network and deploy the Web service. Open a command shell, navigate to the project folder and run `bin/start_network.bat` or `bin/start_network.sh`. The Web service can then be reached at _http://localhost:8080_.
 
+#Initializing the database
+When the Web service is running perform a GET request to _http://localhost:8080/api/initDb_. This will create the required tables in the database. Existing tables will not be overwritten. If you want to force overwriting of existing tables add a query parameter _force=true_ to the request.
+
 #Web service API
 The Web service's RESTful API follows to some extent the [Common Recommender REST API] (http://www.recsyswiki.com/wiki/Common_Recommender_REST_API) on the [ACM RecSys Wiki] (http://www.recsyswiki.com/). The provided resources and operations are documented using [Swagger] (http://swagger.io/). When the service is running, the Swagger JSON file is reachable at _http://localhost:8080/swagger.json_ and can be displayed using [SwaggerUI] (http://swagger.io/swagger-ui/):
 
